@@ -12,11 +12,8 @@ only** — local/npm `stdio`, a small set of read-only, hospitality-shaped tools
 This is the safety-critical part of this repo. Get it exactly right.
 
 - **`main` is read-only. There are no write paths and no "safe" exceptions.**
-  `src/server.ts` registers six read tools and nothing else:
-  `list_unread_guest_threads`, `get_conversation_context`,
-  `get_reservation_brief`, `get_listing_brief`, `search_reservations`,
-  `search_conversations`. There is no write-tool registration, no
-  `HOSTAWAY_MCP_READONLY` flag, and no `src/write-infra/` on `main`.
+  No write-tool registration, `HOSTAWAY_MCP_READONLY` toggle or `src/write-infra/` on main.
+  The exact registered tool surface is pinned in `tests/tools/server.test.ts`.
 - **No PMS mutation.** Sending guest messages and mutating reservations or
   listings are explicit V1 Non-Goals (see `README.md`). The server only reads
   from Hostaway; it never writes to a guest, a reservation, or a listing.
@@ -68,9 +65,8 @@ Worker/distribution surface and no shared-client split on `main`.
   `normalizers.ts`, `briefs.ts`, `attention.ts`, `types.ts`).
 - **Entrypoint** — `src/cli.ts` (stdio CLI), `src/server.ts`
   (`createHostawayMcpServer` wiring).
-- **Tests** — `tests/hostaway/*`, `tests/tools/server.test.ts`.
-- **Distribution metadata** — `server.json` (MCP registry), `package.json`
-  (`bin: hostaway-mcp`), published as an npm package over stdio.
+- **Tests** — `tests/hostaway/*`, `tests/tools/server.test.ts`. The npm registry contract
+  between `package.json` and `server.json` is checked in `tests/registry.test.ts`.
 
 ## Core Rules
 
