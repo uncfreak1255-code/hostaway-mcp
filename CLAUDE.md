@@ -6,8 +6,7 @@ skill routing. This file is only the Claude-specific delta.
 
 ## Safety-critical reminder
 
-`main` is **read-only**: six read tools in `src/server.ts`, no write paths, no
-PMS mutation. Adding any write surface is a [SENSITIVE CHANGE] — see the
+`main` is **read-only**: no write paths or PMS mutation. Adding any write surface is a [SENSITIVE CHANGE] — see the
 write-safety contract in `AGENTS.md`. Default to read-only; never print or
 commit `HOSTAWAY_API_TOKEN`, and never read/echo `.mcp.local.json` or
 `.mcpregistry_*`.
