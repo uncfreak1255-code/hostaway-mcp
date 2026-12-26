@@ -33,6 +33,7 @@
   "scripts": {
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
     "check": "tsc --noEmit",
+    "check:pointers": "node scripts/check-agent-pointers.mjs",
     "test": "vitest run"
   },
   "keywords": [

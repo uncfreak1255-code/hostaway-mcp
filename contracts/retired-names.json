@@ -1,0 +1,81 @@
+{
+  "canonical": "seascape-hub/contracts/retired-names.json",
+  "note": "Seed list for this repo until the Hub canonical copy exists. Do not copy Hub shared knowledge rules here.",
+  "names": [
+    {
+      "name": "sawyer-hold",
+      "replacedBy": "GitHub drafts",
+      "retiredOn": "2026-12-26"
+    },
+    {
+      "name": "needs-sawyer",
+      "replacedBy": "GitHub drafts",
+      "retiredOn": "2026-12-26"
+    },
+    {
+      "name": "hold",
+      "replacedBy": "GitHub drafts",
+      "retiredOn": "2026-12-26",
+      "match": "label",
+      "reason": "Match only when the line talks about labels, so ordinary uses of hold stay quiet."
+    },
+    {
+      "name": "seascape-heat",
+      "replacedBy": "seascape-pool-heat-kit"
+    },
+    {
+      "name": "pool-heat-dashboard",
+      "replacedBy": "seascape-pool-heat-kit"
+    },
+    {
+      "name": "RentalVoice",
+      "replacedBy": "seascape-app",
+      "retiredOn": "2026-10-27"
+    },
+    {
+      "name": "seascape-vacations-2026",
+      "replacedBy": "seascape-vacations-site"
+    },
+    {
+      "name": "sawyer-hub",
+      "replacedBy": "seascape-hub"
+    },
+    {
+      "name": "alice-trading-bot",
+      "replacedBy": "archived"
+    },
+    {
+      "name": "seascape-ai",
+      "replacedBy": "archived"
+    },
+    {
+      "name": "OpenCode",
+      "replacedBy": "removed from the Mac",
+      "retiredOn": "2026-12-21"
+    },
+    {
+      "name": "Matt Pocock",
+      "replacedBy": "pstack",
+      "retiredOn": "2026-12-23"
+    },
+    {
+      "name": "mattpocock-skills",
+      "replacedBy": "pstack",
+      "retiredOn": "2026-12-23"
+    },
+    {
+      "name": "last30days",
+      "replacedBy": "removed",
+      "retiredOn": "2026-12-25"
+    },
+    {
+      "name": "gbrain-codex-lookup",
+      "replacedBy": "retired"
+    },
+    {
+      "name": "Seascape COO",
+      "replacedBy": "Chief of Staff",
+      "retiredOn": "2026-12-21"
+    }
+  ]
+}
