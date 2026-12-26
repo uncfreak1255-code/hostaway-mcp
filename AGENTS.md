@@ -39,6 +39,7 @@ npm install        # install dependencies (Node >= 22)
 npm test           # vitest run — the full test suite
 npm run check      # tsc --noEmit — typecheck gate
 npm run build      # rm -rf dist && tsc -p tsconfig.build.json
+npm run check:pointers  # warning-only scan of agent instruction pointers
 ```
 
 Run the stdio server locally after a build:
@@ -52,8 +53,8 @@ Gates run in two places:
   shared guardrail kit. `.guardrails.json` enforces feature-branch workflow and
   protects `main`/`master`.
 - **GitHub Actions CI** (`.github/workflows/ci.yml`) runs
-  `npm ci`, `npm test`, `npm run check`, and `npm run build` on PRs to and
-  pushes to `main`.
+  `npm ci`, `npm test`, `npm run check`, `npm run build`, and
+  `npm run check:pointers` on PRs to and pushes to `main`.
 
 ## File Map
 
@@ -74,7 +75,6 @@ Worker/distribution surface and no shared-client split on `main`.
 - Prefer explicit, hospitality-shaped tools over broad raw API coverage.
 - Reuse proven Hostaway field and workflow mappings from:
   - `/Users/sawbeck/Projects/seascape-ops/scripts/hostaway-poller.js`
-  - `/Users/sawbeck/Projects/seascape-ops/scripts/import-hostaway-conversations.js`
 - Do not copy Seascape runtime concerns into this repo: Discord posting,
   launchd jobs, watchdogs, mailbox plumbing, or local runtime state.
 

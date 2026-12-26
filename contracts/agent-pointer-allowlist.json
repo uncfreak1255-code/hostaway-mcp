@@ -1,0 +1,28 @@
+{
+  "entries": [
+    {
+      "token": "/Users/sawbeck/Projects/seascape-ops/scripts/hostaway-poller.js",
+      "reason": "Cross-repo mapping source. Confirmed present in seascape-ops on 2026-12-26; this checkout cannot see that file."
+    },
+    {
+      "token": "agent-finish",
+      "reason": "Landing command on Sawyer's Mac. Not in this repo. seascape-ops/scripts/agent-finish.js is ops runtime closeout, not this repo's landing command."
+    },
+    {
+      "token": "src/write-infra/",
+      "reason": "Forbidden write surface. The path must stay absent on main."
+    },
+    {
+      "token": "wrangler.toml",
+      "reason": "Named as a Non-Goal. The file must stay absent in this repo."
+    },
+    {
+      "token": ".mcp.local.json",
+      "reason": "Local secret file. Gitignored and never committed."
+    },
+    {
+      "token": ".mcpregistry_*",
+      "reason": "Local registry secret files. Gitignored and never committed."
+    }
+  ]
+}
